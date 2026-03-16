@@ -1,0 +1,6 @@
+/.claude
+/.features
+/documents
+bin/
+indexes/
+*.exe
